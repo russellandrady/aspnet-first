@@ -1,0 +1,33 @@
+@rootUrl = http://localhost:5148
+
+GET {{rootUrl}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{rootUrl}}/api/books/
+Accept: application/json
+
+###
+GET {{rootUrl}}/api/books/2
+Accept: application/json
+
+###
+POST {{rootUrl}}/api/books
+Content-Type: application/json
+{
+  "Id": 3,
+  "Title": "The Worst Gatsby",
+  "Author": "F. Scott The Man"
+}
+
+###
+PUT {{rootUrl}}/api/books/3
+Content-Type: application/json
+{
+  "Id": 2,
+  "Title": "To Kill a Man",
+  "Author": "F. Scott The Idiot"
+}
+
+###
+DELETE {{rootUrl}}/api/books/2
